@@ -1,25 +1,28 @@
-# Hi, I'm Travis
+# Travis Murphy
 
-I build practical tools for working with data and content. My background is in copywriting, research, and video production; my projects turn recurring tasks into small apps with clear inputs and useful outputs.
+I build data tools and automations for AI agents and everyday research work: MCP servers, Apify Actors, and small apps with clear inputs and useful outputs.
 
-## Featured projects
+## Featured
 
-| Project | What it does | Links |
-| --- | --- | --- |
-| **Shopify Snapshot Compare** | Find product and variant changes between catalogue exports, then download a comparison report. | [Try it](https://travis-shopify-snapshot-compare.divineburl2.chatgpt.site) · [Code](https://github.com/travisjmurphy/automation-portfolio/tree/main/apps/shopify-snapshot-compare) |
-| **Transcript Clip Planner** | Turn an SRT/VTT transcript into an ordered clip plan with timestamps, hooks, B-roll ideas, and editor notes. | [Try it](https://travis-transcript-clip-planner.divineburl2.chatgpt.site) · [Code](https://github.com/travisjmurphy/automation-portfolio/tree/main/apps/transcript-clip-planner) |
-| **Canadian Permit Explorer** | Search and filter building-permit exports while keeping the source, licence, and coverage limits visible. | [Try it](https://travis-canadian-permit-explorer.divineburl2.chatgpt.site) · [Code](https://github.com/travisjmurphy/automation-portfolio/tree/main/apps/canadian-permit-explorer) |
+**[loudtzu-actors-mcp](https://github.com/travisjmurphy/loudtzu-actors-mcp)** — An MCP server that gives AI agents 9 Canadian open-data and retail-price tools (building permits, federal corporations, recalls, charities, funding programs, plus Best Buy Canada, Loblaw banners, Shopify and WooCommerce). It runs on the caller's own Apify account.
 
-All three run in the browser and include sample data, tests, example outputs, and local setup instructions. You can try the demos without an account or API key.
+[GitHub](https://github.com/travisjmurphy/loudtzu-actors-mcp) · [npm](https://www.npmjs.com/package/loudtzu-actors-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.travisjmurphy/loudtzu-actors-mcp)
 
-[![Shopify Snapshot Compare workspace](https://raw.githubusercontent.com/travisjmurphy/automation-portfolio/main/apps/shopify-snapshot-compare/docs/screenshot.png)](https://travis-shopify-snapshot-compare.divineburl2.chatgpt.site)
+**[automation-portfolio](https://github.com/travisjmurphy/automation-portfolio)** — Working browser demos and case studies, including Shopify catalogue diffs, a transcript clip planner, a Canadian permit explorer, and a documented Make lead-intake pilot.
 
-## Automation and data projects
+| Demo | What it does |
+| --- | --- |
+| [Shopify Snapshot Compare](https://travis-shopify-snapshot-compare.divineburl2.chatgpt.site) | Find product and variant changes between catalogue exports, then download a comparison report. |
+| [Transcript Clip Planner](https://travis-transcript-clip-planner.divineburl2.chatgpt.site) | Turn an SRT/VTT transcript into an ordered clip plan with timestamps, hooks, B-roll ideas, and editor notes. |
+| [Canadian Permit Explorer](https://travis-canadian-permit-explorer.divineburl2.chatgpt.site) | Search and filter building-permit exports while keeping the source, licence, and coverage limits visible. |
 
-I also publish data tools through my **[Apify store](https://apify.com/loudtzu)**, including Shopify product exports and Canadian building permits. My **[Make lead-intake case study](https://github.com/travisjmurphy/automation-portfolio/blob/main/case-studies/make-lead-intake.md)** documents an inactive pilot tested with fictional inquiries, duplicate prevention, and unsent reply previews.
+The demos run in the browser with sample data. No account or API key is required.
 
-## How I build
+## Open pull requests
 
-I use Codex, Grokbot, and other AI tools to help build, test, and document projects. I'm developing my experience with TypeScript, APIs, webhooks, and workflow automation by making tools that solve specific problems and showing how they work.
+- [x402-foundation/x402 #4285](https://github.com/x402-foundation/x402/pull/4285) — add x402-safe-wallet to the project's third-party utilities list.
+- [punkpeye/awesome-mcp-servers #19415](https://github.com/punkpeye/awesome-mcp-servers/pull/19415) — list loudtzu-actors-mcp.
 
-**[Explore the full portfolio →](https://github.com/travisjmurphy/automation-portfolio)**
+## How I work
+
+My background is in copywriting, research, and video production. I use Codex, Grok Bot, and other AI tools to help build, test, and document projects, and I focus on TypeScript, APIs, and workflow automation that solve a specific problem and show how they work.
