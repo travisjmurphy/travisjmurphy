@@ -1,6 +1,10 @@
 # Travis Murphy
 
-I build data tools and automations for AI agents and everyday research work: MCP servers, Apify Actors, and small apps with clear inputs and useful outputs.
+Founder of [Automation Agent Labs](https://tzuloud.substack.com/). I build data tools for AI agents and the people who use them: Apify Actors, MCP servers, x402 services, and small apps that turn raw data into something useful.
+
+- **[Apify Store](https://apify.com/loudtzu):** Published 88 public Actors used by 175 users, with a 99% successful-run rate as of November 27, 2026.
+- **[x402](https://www.x402scan.com/server/37639bd2-fafe-4012-922a-93b5d9d2d883):** Shipped mainnet services with nine hosts accepted by x402scan, including Token Cards.
+- **[Price Ledger MCP](https://github.com/travisjmurphy/price-ledger-mcp):** Built an MCP server for querying historical prices across seven Canadian and U.S. series.
 
 ## Featured
 
@@ -18,10 +22,10 @@ I build data tools and automations for AI agents and everyday research work: MCP
 
 The demos run in the browser with sample data. No account or API key is required.
 
-## Open pull requests
+## Open-source projects and contributions
 
-- [x402-foundation/x402 #4285](https://github.com/x402-foundation/x402/pull/4285) — add x402-safe-wallet to the project's third-party utilities list.
-- [punkpeye/awesome-mcp-servers #19415](https://github.com/punkpeye/awesome-mcp-servers/pull/19415) — list loudtzu-actors-mcp.
+- [x402-foundation/x402 #4285](https://github.com/x402-foundation/x402/pull/4285) — x402-safe-wallet utilities-list submission.
+- [punkpeye/awesome-mcp-servers #19415](https://github.com/punkpeye/awesome-mcp-servers/pull/19415) — loudtzu-actors-mcp directory submission.
 
 ## How I work
 
