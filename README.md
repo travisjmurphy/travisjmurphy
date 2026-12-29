@@ -8,7 +8,7 @@ Founder of [Automation Agent Labs](https://tzuloud.substack.com/). I build data 
 
 ## Live x402 data APIs
 
-Ten new hosted APIs, with 59 paid method/routes listed on x402scan, published December 28–29, 2026. These expose machine-readable x402 v2 payment requirements on Base mainnet (USDC), OpenAPI and MCP discovery. The payment challenges and public discovery routes have been checked; an actual paid production settlement is still unverified.
+Fifteen new hosted APIs, with 89 verified x402 payment method/routes (83 listed on x402scan), published December 28–29, 2026. These expose machine-readable x402 v2 payment requirements on Base mainnet (USDC), OpenAPI and MCP discovery. The payment challenges and public discovery routes have been checked; an actual paid production settlement is still unverified.
 
 | Service | Live endpoint | Per request |
 | --- | --- | --- |
@@ -22,6 +22,11 @@ Ten new hosted APIs, with 59 paid method/routes listed on x402scan, published De
 | CPSC consumer product recalls | [API](https://us-cpsc-product-recalls-safety-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/e6bff5b2-a6c8-41c4-8284-8dc7601857c0) | $0.004 |
 | U.S. Treasury reference rates | [API](https://us-treasury-macro-rates-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/ee2b7023-93d1-46e0-b8a4-e8eee1532977) | $0.004 |
 | USGS earthquake monitoring | [API](https://usgs-earthquakes-natural-hazards-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/305ab0c7-f5bd-4dc4-b502-275b2cf87c69) | $0.004 |
+| Bank of Canada rates, yields and FX | [API](https://ca-bank-of-canada-valet-macro-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/fe295b3d-e956-4538-b19b-3bee3a82b6fa) | $0.004 |
+| Statistics Canada CPI, labour and GDP | [API](https://ca-statcan-economic-indicators-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/9223f87d-7ff9-4f2d-86b8-e7268c7e4ff1) | $0.004 |
+| CFPB aggregate consumer complaints | [API](https://us-cfpb-consumer-complaints-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/d020d402-4c57-4a29-a36d-8385a3254540) | $0.004 |
+| FDIC bank institutions and failures | [API](https://us-fdic-bank-health-failures-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/c6bc16eb-545d-4c3a-ba65-7614d0de5da9) | $0.004 |
+| U.S. federal contracts and grants | [API](https://us-federal-contracts-grants-live.loudtzu.workers.dev/) · [OpenAPI](https://us-federal-contracts-grants-live.loudtzu.workers.dev/openapi.json) | $0.004 |
 
 ## Featured
 
