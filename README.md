@@ -8,7 +8,7 @@ Founder of [Automation Agent Labs](https://tzuloud.substack.com/). I build data 
 
 ## Live x402 data APIs
 
-Fifteen new hosted APIs, with 89 verified x402 payment method/routes (all 89 listed on x402scan), published December 28–29, 2026. These expose machine-readable x402 v2 payment requirements on Base mainnet (USDC), OpenAPI and MCP discovery. The payment challenges and public discovery routes have been checked; an actual paid production settlement is still unverified.
+Twenty-four new hosted APIs, with 133 verified x402 payment method/routes (119 listed on x402scan), published December 28–29, 2026. These expose machine-readable x402 v2 payment requirements on Base mainnet (USDC), OpenAPI and MCP discovery. The payment challenges and public discovery routes have been checked; an actual paid production settlement is still unverified.
 
 | Service | Live endpoint | Per request |
 | --- | --- | --- |
@@ -27,6 +27,15 @@ Fifteen new hosted APIs, with 89 verified x402 payment method/routes (all 89 lis
 | CFPB aggregate consumer complaints | [API](https://us-cfpb-consumer-complaints-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/d020d402-4c57-4a29-a36d-8385a3254540) | $0.004 |
 | FDIC bank institutions and failures | [API](https://us-fdic-bank-health-failures-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/c6bc16eb-545d-4c3a-ba65-7614d0de5da9) | $0.004 |
 | U.S. federal contracts and grants | [API](https://us-federal-contracts-grants-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/18243b76-0c38-41e3-8fbb-394c1aabb449) | $0.004 |
+| GLEIF legal entity intelligence | [API](https://global-gleif-lei-corporate-entities-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/9153b9ae-bdd4-46ff-aea1-73343dded0f6) | $0.004 |
+| UK economic indicators | [API](https://uk-ons-economic-macro-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/f3a72347-8a01-45ad-b230-64637aff3a01) | $0.004 |
+| U.S. airport delays and aviation weather | [API](https://us-aviation-airport-status-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/002e4dda-aa66-4450-9d17-301e46aa0fe1) | $0.004 |
+| CFTC futures positioning | [API](https://us-cftc-cot-futures-positioning-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/6dcf6b38-95da-4c0a-bacf-9c56a7e60156) | $0.004 |
+| NOAA weather and drought | [API](https://us-noaa-climate-storms-drought-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/35e1288b-0a3d-4c57-b0a7-37fecd46a226) | $0.004 |
+| Base USDC nonce checks | [API](https://x402-base-usdc-nonce-inspector.loudtzu.workers.dev/) · [OpenAPI](https://x402-base-usdc-nonce-inspector.loudtzu.workers.dev/openapi.json) | $0.002 |
+| Base ERC-20 allowance audit | [API](https://x402-base-erc20-allowance-audit.loudtzu.workers.dev/) · [OpenAPI](https://x402-base-erc20-allowance-audit.loudtzu.workers.dev/openapi.json) | $0.002 |
+| Base gas and L1 fee estimates | [API](https://x402-base-gas-l1-fee-oracle.loudtzu.workers.dev/) · [OpenAPI](https://x402-base-gas-l1-fee-oracle.loudtzu.workers.dev/openapi.json) | $0.002 |
+| Batch token metadata | [API](https://x402-base-token-metadata-inspector.loudtzu.workers.dev/) · [OpenAPI](https://x402-base-token-metadata-inspector.loudtzu.workers.dev/openapi.json) | $0.002 |
 
 **[Canada Pay-Check](https://canada-pay-check.loudtzu.workers.dev/)** — Canadian counterparty data checks at $0.01 per lookup / $0.005 per batch item. Live data refreshed December 29, 2026; both unpaid payment challenges verified.
 
