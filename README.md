@@ -8,7 +8,7 @@ Founder of [Automation Agent Labs](https://tzuloud.substack.com/). I build data 
 
 ## Live x402 data APIs
 
-Thirty new hosted APIs, with 164 verified x402 payment method/routes (all 164 listed on x402scan), published December 28–29, 2026. These expose machine-readable x402 v2 payment requirements on Base mainnet (USDC), OpenAPI and MCP discovery. The payment challenges and public discovery routes have been checked; an actual paid production settlement is still unverified.
+Thirty-six new hosted APIs, with 196 verified x402 payment method/routes (all 196 listed on x402scan), published December 28–29, 2026. These expose machine-readable x402 v2 payment requirements on Base mainnet (USDC), OpenAPI and MCP discovery. The payment challenges and public discovery routes have been checked; an actual paid production settlement is still unverified.
 
 | Service | Live endpoint | Per request |
 | --- | --- | --- |
@@ -42,6 +42,12 @@ Thirty new hosted APIs, with 164 verified x402 payment method/routes (all 164 li
 | NY Fed SOFR, repo and liquidity | [API](https://us-nyfed-sofr-repo-liquidity-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/2090236c-073b-457c-98a7-12dc3171b978) | $0.002 |
 | Base transaction receipt verifier | [API](https://x402-base-tx-receipt-verifier.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/06d0958d-0cd6-4636-b49d-abb74992550c) | $0.002 |
 | Base Basename lookup | [API](https://x402-base-basename-resolver.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/9a2ac03f-d6be-4732-9c41-85ebe215ee0c) | $0.002 |
+| CVE / CISA KEV / EPSS advisory facts | [API](https://cve-kev-epss-security-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/eec843b7-d2c2-489d-833d-8e35c50ac083) | $0.004 |
+| OECD leading economic indicators | [API](https://global-oecd-leading-indicators-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/34bbf72e-ad07-4611-8c53-845de47dd8b1) | $0.004 |
+| CMS hospital quality metrics | [API](https://us-cms-hospital-quality-medicare-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/ad9a79c6-376a-4754-8eba-c11c087c64c5) | $0.004 |
+| EPA water and Superfund compliance data | [API](https://us-epa-water-superfund-compliance-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/cbc96d91-1135-4fde-8722-8f2ebeb32fcf) | $0.004 |
+| FEMA disaster and funding data | [API](https://us-fema-disasters-emergency-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/7e0e8970-bde9-4b22-b29b-a62ab7979577) | $0.004 |
+| Recent Base USDC authorization-event checker | [API](https://x402-base-usdc-receipt-oracle.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/5d12dbd2-943d-4bd0-b8ec-11d0da19b6d3) | $0.004 |
 
 **[Canada Pay-Check](https://canada-pay-check.loudtzu.workers.dev/)** — Canadian counterparty data checks at $0.01 per lookup / $0.005 per batch item. Live data refreshed December 29, 2026; both unpaid payment challenges verified.
 
