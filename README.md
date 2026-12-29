@@ -8,7 +8,7 @@ Founder of [Automation Agent Labs](https://tzuloud.substack.com/). I build data 
 
 ## Live x402 data APIs
 
-Thirty-six new hosted APIs, with 196 verified x402 payment method/routes (all 196 listed on x402scan), published December 28–29, 2026. These expose machine-readable x402 v2 payment requirements on Base mainnet (USDC), OpenAPI and MCP discovery. The payment challenges and public discovery routes have been checked; an actual paid production settlement is still unverified.
+Thirty-eight new hosted APIs, with 208 verified x402 payment method/routes (all 208 listed on x402scan), published December 28–29, 2026. These expose machine-readable x402 v2 payment requirements on Base mainnet (USDC), OpenAPI and MCP discovery. The payment challenges and public discovery routes have been checked; an actual paid production settlement is still unverified.
 
 | Service | Live endpoint | Per request |
 | --- | --- | --- |
@@ -48,6 +48,8 @@ Thirty-six new hosted APIs, with 196 verified x402 payment method/routes (all 19
 | EPA water and Superfund compliance data | [API](https://us-epa-water-superfund-compliance-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/cbc96d91-1135-4fde-8722-8f2ebeb32fcf) | $0.004 |
 | FEMA disaster and funding data | [API](https://us-fema-disasters-emergency-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/7e0e8970-bde9-4b22-b29b-a62ab7979577) | $0.004 |
 | Recent Base USDC authorization-event checker | [API](https://x402-base-usdc-receipt-oracle.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/5d12dbd2-943d-4bd0-b8ec-11d0da19b6d3) | $0.004 |
+| ClinicalTrials.gov study registry intelligence | [API](https://us-clinical-trials-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/1faa6332-abba-4d38-8b3e-6db781f14eaa) | $0.004 |
+| CDC public aggregate health surveillance | [API](https://us-cdc-public-health-surveillance-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/8c6c88f9-bbef-41cf-9601-618149a3a274) | $0.004 |
 
 **[Canada Pay-Check](https://canada-pay-check.loudtzu.workers.dev/)** — Canadian counterparty data checks at $0.01 per lookup / $0.005 per batch item. Live data refreshed December 29, 2026; both unpaid payment challenges verified.
 
