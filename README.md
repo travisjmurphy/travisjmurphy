@@ -8,7 +8,7 @@ Founder of [Automation Agent Labs](https://tzuloud.substack.com/). I build data 
 
 ## Live x402 data APIs
 
-Twenty-four new hosted APIs, with 133 verified x402 payment method/routes (all 133 listed on x402scan), published December 28–29, 2026. These expose machine-readable x402 v2 payment requirements on Base mainnet (USDC), OpenAPI and MCP discovery. The payment challenges and public discovery routes have been checked; an actual paid production settlement is still unverified.
+Thirty new hosted APIs, with 164 verified x402 payment method/routes (all 164 listed on x402scan), published December 28–29, 2026. These expose machine-readable x402 v2 payment requirements on Base mainnet (USDC), OpenAPI and MCP discovery. The payment challenges and public discovery routes have been checked; an actual paid production settlement is still unverified.
 
 | Service | Live endpoint | Per request |
 | --- | --- | --- |
@@ -36,6 +36,12 @@ Twenty-four new hosted APIs, with 133 verified x402 payment method/routes (all 1
 | Base ERC-20 allowance audit | [API](https://x402-base-erc20-allowance-audit.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/d9c318e0-21b2-458c-b0cf-0a3d30026f4d) | $0.002 |
 | Base gas and L1 fee estimates | [API](https://x402-base-gas-l1-fee-oracle.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/fc92096e-e116-46e9-82c6-2bf31da1cc95) | $0.002 |
 | Batch token metadata | [API](https://x402-base-token-metadata-inspector.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/15ce7973-fae5-4e08-9e0f-c93bdc8eca0b) | $0.002 |
+| Australian inflation, GDP and labour | [API](https://au-abs-rba-economic-macro-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/82e1b2c7-f605-423d-a710-61b6df002933) | $0.004 |
+| Wikimedia pageview trends | [API](https://global-wikimedia-pageviews-trends-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/cb730116-0a72-49eb-9aa4-c160d4e49871) | $0.002 |
+| U.S. freight and aviation statistics | [API](https://us-dot-bts-aviation-freight-stats-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/0a77870f-7aa7-4941-82df-403457ef18f1) | $0.004 |
+| NY Fed SOFR, repo and liquidity | [API](https://us-nyfed-sofr-repo-liquidity-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/2090236c-073b-457c-98a7-12dc3171b978) | $0.002 |
+| Base transaction receipt verifier | [API](https://x402-base-tx-receipt-verifier.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/06d0958d-0cd6-4636-b49d-abb74992550c) | $0.002 |
+| Base Basename lookup | [API](https://x402-base-basename-resolver.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/9a2ac03f-d6be-4732-9c41-85ebe215ee0c) | $0.002 |
 
 **[Canada Pay-Check](https://canada-pay-check.loudtzu.workers.dev/)** — Canadian counterparty data checks at $0.01 per lookup / $0.005 per batch item. Live data refreshed December 29, 2026; both unpaid payment challenges verified.
 
