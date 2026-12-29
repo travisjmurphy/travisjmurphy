@@ -8,12 +8,12 @@ Founder of [Automation Agent Labs](https://tzuloud.substack.com/). I build data 
 
 ## Live x402 data APIs
 
-Fifteen new hosted APIs, with 89 verified x402 payment method/routes (83 listed on x402scan), published December 28–29, 2026. These expose machine-readable x402 v2 payment requirements on Base mainnet (USDC), OpenAPI and MCP discovery. The payment challenges and public discovery routes have been checked; an actual paid production settlement is still unverified.
+Fourteen currently live new hosted APIs, with 85 verified x402 payment method/routes (79 active routes listed on x402scan), published December 28–29, 2026. These expose machine-readable x402 v2 payment requirements on Base mainnet (USDC), OpenAPI and MCP discovery. The payment challenges and public discovery routes have been checked; an actual paid production settlement is still unverified.
 
 | Service | Live endpoint | Per request |
 | --- | --- | --- |
 | U.S. tariffs and duties | [API](https://us-usitc-hts-tariffs-duties-live.loudtzu.workers.dev/) · [OpenAPI](https://us-usitc-hts-tariffs-duties-live.loudtzu.workers.dev/openapi.json) | $0.004 |
-| Base contract safety | [API](https://x402-base-contract-safety-oracle.loudtzu.workers.dev/) · [OpenAPI](https://x402-base-contract-safety-oracle.loudtzu.workers.dev/openapi.json) | $0.002–$0.003 |
+| Base contract safety | Temporarily private during upstream provider terms review | $0.002–$0.003 |
 | U.S. housing price index | [API](https://us-fhfa-housing-price-index-live.loudtzu.workers.dev/) · [OpenAPI](https://us-fhfa-housing-price-index-live.loudtzu.workers.dev/openapi.json) | $0.004 |
 | World Bank macro indicators | [API](https://global-world-bank-macro-indicators-live.loudtzu.workers.dev/) · [OpenAPI](https://global-world-bank-macro-indicators-live.loudtzu.workers.dev/openapi.json) | $0.004 |
 | FDA enforcement recalls | [API](https://us-fda-drug-food-recalls-live.loudtzu.workers.dev/) · [OpenAPI](https://us-fda-drug-food-recalls-live.loudtzu.workers.dev/openapi.json) | $0.004 |
