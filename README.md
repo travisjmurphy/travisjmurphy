@@ -6,6 +6,20 @@ Founder of [Automation Agent Labs](https://tzuloud.substack.com/). I build data 
 - **[x402](https://www.x402scan.com/server/37639bd2-fafe-4012-922a-93b5d9d2d883):** Shipped mainnet services with nine hosts accepted by x402scan, including Token Cards.
 - **[Price Ledger MCP](https://github.com/travisjmurphy/price-ledger-mcp):** Built an MCP server for querying historical prices across seven Canadian and U.S. series.
 
+## Live x402 data APIs
+
+Seven new hosted APIs, published December 28–29, 2026. These expose machine-readable x402 v2 payment requirements on Base mainnet (USDC), OpenAPI and MCP discovery. The payment challenges and public discovery routes have been checked; an actual paid production settlement is still unverified.
+
+| Service | Live endpoint | Per request |
+| --- | --- | --- |
+| U.S. tariffs and duties | [API](https://us-usitc-hts-tariffs-duties-live.loudtzu.workers.dev/) · [OpenAPI](https://us-usitc-hts-tariffs-duties-live.loudtzu.workers.dev/openapi.json) | $0.004 |
+| Base contract safety | [API](https://x402-base-contract-safety-oracle.loudtzu.workers.dev/) · [OpenAPI](https://x402-base-contract-safety-oracle.loudtzu.workers.dev/openapi.json) | $0.002–$0.003 |
+| U.S. housing price index | [API](https://us-fhfa-housing-price-index-live.loudtzu.workers.dev/) · [OpenAPI](https://us-fhfa-housing-price-index-live.loudtzu.workers.dev/openapi.json) | $0.004 |
+| World Bank macro indicators | [API](https://global-world-bank-macro-indicators-live.loudtzu.workers.dev/) · [OpenAPI](https://global-world-bank-macro-indicators-live.loudtzu.workers.dev/openapi.json) | $0.004 |
+| FDA enforcement recalls | [API](https://us-fda-drug-food-recalls-live.loudtzu.workers.dev/) · [OpenAPI](https://us-fda-drug-food-recalls-live.loudtzu.workers.dev/openapi.json) | $0.004 |
+| Federal Register regulations | [API](https://us-federal-register-regulations-live.loudtzu.workers.dev/) · [OpenAPI](https://us-federal-register-regulations-live.loudtzu.workers.dev/openapi.json) | $0.004 |
+| NHTSA vehicle recalls and safety | [API](https://us-nhtsa-vehicle-recalls-safety-live.loudtzu.workers.dev/) · [OpenAPI](https://us-nhtsa-vehicle-recalls-safety-live.loudtzu.workers.dev/openapi.json) | $0.004 |
+
 ## Featured
 
 **[loudtzu-actors-mcp](https://github.com/travisjmurphy/loudtzu-actors-mcp)** — An MCP server that gives AI agents 9 Canadian open-data and retail-price tools (building permits, federal corporations, recalls, charities, funding programs, plus Best Buy Canada, Loblaw banners, Shopify and WooCommerce). It runs on the caller's own Apify account.
