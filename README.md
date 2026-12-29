@@ -8,12 +8,12 @@ Founder of [Automation Agent Labs](https://tzuloud.substack.com/). I build data 
 
 ## Live x402 data APIs
 
-Fourteen currently live new hosted APIs, with 85 verified x402 payment method/routes (79 active routes listed on x402scan), published December 28–29, 2026. These expose machine-readable x402 v2 payment requirements on Base mainnet (USDC), OpenAPI and MCP discovery. The payment challenges and public discovery routes have been checked; an actual paid production settlement is still unverified.
+Fifteen new hosted APIs, with 89 verified x402 payment method/routes (all 89 listed on x402scan), published December 28–29, 2026. These expose machine-readable x402 v2 payment requirements on Base mainnet (USDC), OpenAPI and MCP discovery. The payment challenges and public discovery routes have been checked; an actual paid production settlement is still unverified.
 
 | Service | Live endpoint | Per request |
 | --- | --- | --- |
 | U.S. tariffs and duties | [API](https://us-usitc-hts-tariffs-duties-live.loudtzu.workers.dev/) · [OpenAPI](https://us-usitc-hts-tariffs-duties-live.loudtzu.workers.dev/openapi.json) | $0.004 |
-| Base contract safety | Temporarily private during upstream provider terms review | $0.002–$0.003 |
+| Base contract safety | [API](https://x402-base-contract-safety-oracle.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/a5d9afdf-7d2a-4e94-8708-1dd2870373a1) | $0.002–$0.003 |
 | U.S. housing price index | [API](https://us-fhfa-housing-price-index-live.loudtzu.workers.dev/) · [OpenAPI](https://us-fhfa-housing-price-index-live.loudtzu.workers.dev/openapi.json) | $0.004 |
 | World Bank macro indicators | [API](https://global-world-bank-macro-indicators-live.loudtzu.workers.dev/) · [OpenAPI](https://global-world-bank-macro-indicators-live.loudtzu.workers.dev/openapi.json) | $0.004 |
 | FDA enforcement recalls | [API](https://us-fda-drug-food-recalls-live.loudtzu.workers.dev/) · [OpenAPI](https://us-fda-drug-food-recalls-live.loudtzu.workers.dev/openapi.json) | $0.004 |
@@ -26,7 +26,9 @@ Fourteen currently live new hosted APIs, with 85 verified x402 payment method/ro
 | Statistics Canada CPI, labour and GDP | [API](https://ca-statcan-economic-indicators-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/9223f87d-7ff9-4f2d-86b8-e7268c7e4ff1) | $0.004 |
 | CFPB aggregate consumer complaints | [API](https://us-cfpb-consumer-complaints-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/d020d402-4c57-4a29-a36d-8385a3254540) | $0.004 |
 | FDIC bank institutions and failures | [API](https://us-fdic-bank-health-failures-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/c6bc16eb-545d-4c3a-ba65-7614d0de5da9) | $0.004 |
-| U.S. federal contracts and grants | [API](https://us-federal-contracts-grants-live.loudtzu.workers.dev/) · [OpenAPI](https://us-federal-contracts-grants-live.loudtzu.workers.dev/openapi.json) | $0.004 |
+| U.S. federal contracts and grants | [API](https://us-federal-contracts-grants-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/18243b76-0c38-41e3-8fbb-394c1aabb449) | $0.004 |
+
+**[Canada Pay-Check](https://canada-pay-check.loudtzu.workers.dev/)** — Canadian counterparty data checks at $0.01 per lookup / $0.005 per batch item. Live data refreshed December 29, 2026; both unpaid payment challenges verified.
 
 ## Featured
 
