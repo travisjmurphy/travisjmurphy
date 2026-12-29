@@ -8,7 +8,7 @@ Founder of [Automation Agent Labs](https://tzuloud.substack.com/). I build data 
 
 ## Live x402 data APIs
 
-Seven new hosted APIs, published December 28–29, 2026. These expose machine-readable x402 v2 payment requirements on Base mainnet (USDC), OpenAPI and MCP discovery. The payment challenges and public discovery routes have been checked; an actual paid production settlement is still unverified.
+Ten new hosted APIs, with 59 paid method/routes listed on x402scan, published December 28–29, 2026. These expose machine-readable x402 v2 payment requirements on Base mainnet (USDC), OpenAPI and MCP discovery. The payment challenges and public discovery routes have been checked; an actual paid production settlement is still unverified.
 
 | Service | Live endpoint | Per request |
 | --- | --- | --- |
@@ -19,6 +19,9 @@ Seven new hosted APIs, published December 28–29, 2026. These expose machine-re
 | FDA enforcement recalls | [API](https://us-fda-drug-food-recalls-live.loudtzu.workers.dev/) · [OpenAPI](https://us-fda-drug-food-recalls-live.loudtzu.workers.dev/openapi.json) | $0.004 |
 | Federal Register regulations | [API](https://us-federal-register-regulations-live.loudtzu.workers.dev/) · [OpenAPI](https://us-federal-register-regulations-live.loudtzu.workers.dev/openapi.json) | $0.004 |
 | NHTSA vehicle recalls and safety | [API](https://us-nhtsa-vehicle-recalls-safety-live.loudtzu.workers.dev/) · [OpenAPI](https://us-nhtsa-vehicle-recalls-safety-live.loudtzu.workers.dev/openapi.json) | $0.004 |
+| CPSC consumer product recalls | [API](https://us-cpsc-product-recalls-safety-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/e6bff5b2-a6c8-41c4-8284-8dc7601857c0) | $0.004 |
+| U.S. Treasury reference rates | [API](https://us-treasury-macro-rates-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/ee2b7023-93d1-46e0-b8a4-e8eee1532977) | $0.004 |
+| USGS earthquake monitoring | [API](https://usgs-earthquakes-natural-hazards-live.loudtzu.workers.dev/) · [x402scan](https://x402scan.com/server/305ab0c7-f5bd-4dc4-b502-275b2cf87c69) | $0.004 |
 
 ## Featured
 
